@@ -1,0 +1,1 @@
+{"privaterooms":"","pridorm":0,"buildsdir":"C:\\Users\\Admin\\AppData\\Roaming/RebornRec","discordpres":true,"astolfo":true,"region":"us"}
